@@ -1,1 +1,32 @@
-
+{
+  "minecraft": {
+    "version": "1.21.1",
+    "modLoaders": [
+      {
+        "id": "neoforge-21.1.268",
+        "primary": true
+      }
+    ]
+  },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "Brasileirão",
+  "version": "1.0.0",
+  "author": "Brasileirão Pixelmon",
+  "overrides": "overrides",
+  "files": [
+    {"projectID": 448233, "fileID": 10144400, "required": true},
+    {"projectID": 429235, "fileID": 7524151, "required": true},
+    {"projectID": 1689768, "fileID": 10459378, "required": true},
+    {"projectID": 289310, "fileID": 8657078, "required": true},
+    {"projectID": 361579, "fileID": 6225208, "required": true},
+    {"projectID": 256717, "fileID": 5623731, "required": true},
+    {"projectID": 908741, "fileID": 6118392, "required": true},
+    {"projectID": 686911, "fileID": 9165518, "required": true},
+    {"projectID": 389487, "fileID": 9790620, "required": true},
+    {"projectID": 238222, "fileID": 9882346, "required": true},
+    {"projectID": 252848, "fileID": 7892954, "required": true},
+    {"projectID": 32274, "fileID": 10140858, "required": true},
+    {"projectID": 360438, "fileID": 8330365, "required": true}
+  ]
+}
